@@ -10,7 +10,7 @@ sudo apt-get install python-catkin-tools python3-dev python3-numpy
 
 The we can proceed to create the catkin workspace
 ```shell
-mkdir -p ~/catkin_ws/src
+git clone https://github.com/pfontana96/ottobot.git ~/catkin_ws
 cd ~/catkin_ws
 catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3
 ```
