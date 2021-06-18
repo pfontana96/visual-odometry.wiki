@@ -1,7 +1,7 @@
-# Requisites
+## Requisites
 This project was developed using the Nvidia Jetson Nano Dev Kit using `Ubuntu 18.04` and `ROS Melodic`
 
-# Set up catkin workspace
+## Set up catkin workspace
 First we have to setup a catkin workspace with `Python 3`. For doing so, we need to install some tools:
 
 ```shell
@@ -15,7 +15,7 @@ cd ~/catkin_ws
 catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3
 ```
 
-# cv_bridge support with Python3 and OpenCV 4.1.1 (Jetson Nano)
+## cv_bridge support with Python3 and OpenCV 4.1.1 (Jetson Nano)
 
 Download `cv_bridge` package for `noetic`. Although the Nano comes with Ubuntu 18.04(i.e. `melodic`), `noetic` is the one with support for installed OpenCv 4 (version installed by default on the Nano).
 
@@ -36,5 +36,19 @@ Finally we build the package
 
 ```shell
 cd ~/catkin_ws
+catkin_make
+```
+## tf2 support for Python 3
+
+Install empy
+
+```shell
+sudo apt-get install python3-empy
+```
+Compile tf2 inside the catkin workspace
+```shell
+cd ~/catkin_ws/src
+git clone -b melodic-devel https://github.com/ros/geometry2.git
+cd ..
 catkin_make
 ```
