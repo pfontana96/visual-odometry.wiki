@@ -8,10 +8,11 @@ First we have to setup a catkin workspace with `Python 3`. For doing so, we need
 sudo apt-get install python-catkin-tools python3-dev python3-numpy
 ```
 
-The we can proceed to create de catkin workspace
+The we can proceed to create the catkin workspace
 ```shell
-mkdir -p ~/catkin_ws/src -DPYTHON_EXECUTABLE=/usr/bin/python3
+mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws
+catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3
 ```
 
 # cv_bridge support with Python3 and OpenCV 4.1.1 (Jetson Nano)
