@@ -52,3 +52,14 @@ git clone -b melodic-devel https://github.com/ros/geometry2.git
 cd ..
 catkin_make
 ```
+
+## Install `yaml-cpp` for correct parsing of camera intrinsics
+Download [yaml-cpp-0.6.0](https://github.com/jbeder/yaml-cpp/releases/tag/yaml-cpp-0.6.0) release and unzip it. Then:
+
+
+```
+cd yaml-cpp-0.6.0
+mkdir build && cd build
+cmake -DCMAKE_POSITION_INDEPENDENT_CODE:BOOL=ON ..
+make install
+```
